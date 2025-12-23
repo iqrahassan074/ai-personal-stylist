@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Stylist",
+  "description": "An AI-powered personal fashion consultant that analyzes your photo to generate personalized, trend-aware outfit recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
